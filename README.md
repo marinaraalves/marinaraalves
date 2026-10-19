@@ -9,7 +9,7 @@ Olá 👋 Eu sou a Marinara!
 
 🚀 Tecnologias e ferramentas
 
-- Automação: n8n, RPA e Selenium
+- Automação: n8n e Selenium
 - Programação: Python
 - Banco de dados: SQL e PostgreSQL
 - Ferramentas: Git, GitHub e VS Code
