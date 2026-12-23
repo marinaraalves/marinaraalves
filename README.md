@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2600&pause=900&color=57A773&center=true&vCenter=true&width=620&lines=Automatizando+processos+com+Python+e+n8n;Bióloga+que+migrou+para+a+tecnologia;Aprendendo+desenvolvimento+web+um+commit+de+cada+vez" alt="Automatizando processos com Python e n8n · Bióloga que migrou para a tecnologia · Aprendendo desenvolvimento web um commit de cada vez" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2600&pause=900&color=57A773&center=true&vCenter=true&width=620&lines=Automatizando+processos+com+Python+e+n8n;Bi%C3%B3loga+que+migrou+para+a+tecnologia;Aprendendo+desenvolvimento+web+um+commit+de+cada+vez" alt="Automatizando processos com Python e n8n · Bióloga que migrou para a tecnologia · Aprendendo desenvolvimento web um commit de cada vez" />
 </p>
 
 ## 🌸 About me
