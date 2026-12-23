@@ -1,26 +1,73 @@
-Olá 👋 Eu sou a Marinara!
+<p align="center">
+  <img src="./assets/banner.png" alt="Marinara Alves — RPA, Automação, Dados e Desenvolvimento" width="100%" />
+</p>
 
-💻 Profissional de TI com foco em RPA e Automação de Processos
-🎓 Graduanda em Análise e Desenvolvimento de Sistemas (ADS)
-🤖 Formação em Análise de Dados e Inteligência Artificial
-⚙️ Desenvolvendo automações com n8n e Python
-🗄️ Estudando SQL, bancos de dados e tecnologias de processamento de dados
-📊 Interessada em tecnologia, análise de dados e melhoria contínua de processos
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2600&pause=900&color=57A773&center=true&vCenter=true&width=620&lines=Automatizando+processos+com+Python+e+n8n;Bióloga+que+migrou+para+a+tecnologia;Aprendendo+desenvolvimento+web+um+commit+de+cada+vez" alt="Automatizando processos com Python e n8n · Bióloga que migrou para a tecnologia · Aprendendo desenvolvimento web um commit de cada vez" />
+</p>
 
-🚀 Tecnologias e ferramentas
+## 🌸 About me
 
-- Automação: n8n e Selenium
-- Programação: Python
-- Banco de dados: SQL e PostgreSQL
-- Ferramentas: Git, GitHub e VS Code
-- Dados: Databricks e Apache Spark (em aprendizado)
+```javascript
+const marinara = {
+  role: "RPA & Automação de Processos",
+  background: "Bióloga licenciada 🧫",
+  studying: "Análise e Desenvolvimento de Sistemas (ADS) 🎓",
+  building: ["Read Journal 📚", "automações que economizam tempo 🤖"],
+  learning: ["HTML", "CSS", "JavaScript", "Git & GitHub", "Databricks", "Apache Spark"],
+  tech: {
+    automation: ["Python", "n8n", "Selenium"],
+    data: ["SQL", "PostgreSQL"],
+    tools: ["Git", "GitHub", "VS Code"],
+  },
+  motto: "Projeto pequeno, commit pequeno, entendimento de verdade ✨",
+};
+```
 
-💡 Sobre mim
+Sou bióloga licenciada e hoje trabalho com **RPA e automação de processos**, transformando tarefas manuais e repetitivas em fluxos que rodam sozinhos. Estou expandindo, aos poucos e com calma, da automação para o **desenvolvimento de aplicações** — e este GitHub é o meu caderno de estudos aberto, com projetos pessoais e a minha evolução na tecnologia. 💜
 
-Atuo na área de Tecnologia da Informação, trabalhando com automação de processos e desenvolvimento de soluções para otimizar atividades operacionais.
+## 🛠️ Tech stack
 
-Atualmente, curso Análise e Desenvolvimento de Sistemas (ADS) e continuo aprimorando meus conhecimentos em programação, análise de dados, integração de sistemas e automação.
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,postgres,html,css,js,git,github,vscode&perline=8" alt="Python, PostgreSQL, HTML, CSS, JavaScript, Git, GitHub e VS Code" />
+</p>
 
-Gosto de aprender na prática, explorar novas tecnologias e transformar processos manuais em soluções mais eficientes.
+<p align="center">
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n" />
+  <img src="https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white" alt="Selenium" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/Análise_de_Dados_e_IA-2E5E3E?style=flat-square" alt="Análise de Dados e IA" />
+</p>
 
-Este GitHub é um espaço para compartilhar meus estudos, projetos e minha evolução na tecnologia. 💜
+## 📚 Featured project
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📖 Read Journal</h3>
+      <p>Um diário de leitura virtual inspirado nos reading journals feitos à mão: páginas de caderno preenchíveis para guardar <em>como foi ler</em> cada livro, com estante, calendário de leitura, metas e desafios.</p>
+      <p><strong>Status:</strong> em construção 🚧<br />
+      <strong>Stack:</strong> HTML · CSS · JavaScript<br />
+      <strong>Aprendendo:</strong> desenvolvimento web e Git na prática</p>
+      <p><em>Skoob registra o que você leu. O Read Journal guarda como foi ler.</em></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🤖 Automações & estudos</h3>
+      <p>Experimentos de automação e dados do dia a dia de RPA: fluxos com Python e n8n, consultas SQL e estudos de análise de dados e IA.</p>
+      <p><strong>Status:</strong> estudos contínuos 🌱<br />
+      <strong>Stack:</strong> Python · n8n · Selenium · SQL<br />
+      <strong>Aprendendo:</strong> Databricks e Apache Spark</p>
+      <p><em>Automatizar o repetitivo para sobrar tempo para o que importa.</em></p>
+    </td>
+  </tr>
+</table>
+
+## 🐍 A cobrinha das contribuições
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/marinaraalves/marinaraalves/output/github-contribution-grid-snake.svg" alt="Cobrinha animada comendo o gráfico de contribuições do GitHub" />
+</p>
+
+---
+
+<p align="center"><em>Organizando processos, automatizando o repetitivo e aprendendo a construir o resto.</em> ✨</p>
