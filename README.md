@@ -6,7 +6,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2600&pause=900&color=57A773&center=true&vCenter=true&width=620&lines=Automatizando+processos+com+Python+e+n8n;Bi%C3%B3loga+que+migrou+para+a+tecnologia;Aprendendo+desenvolvimento+web+um+commit+de+cada+vez" alt="Automatizando processos com Python e n8n · Bióloga que migrou para a tecnologia · Aprendendo desenvolvimento web um commit de cada vez" />
 </p>
 
-## 🌸 About me
+## 🌸 Sobre mim
 
 ```javascript
 const marinara = {
@@ -26,7 +26,7 @@ const marinara = {
 
 Sou bióloga licenciada e hoje trabalho com **RPA e automação de processos**, transformando tarefas manuais e repetitivas em fluxos que rodam sozinhos. Estou expandindo, aos poucos e com calma, da automação para o **desenvolvimento de aplicações** — e este GitHub é o meu caderno de estudos aberto, com projetos pessoais e a minha evolução na tecnologia. 💜
 
-## 🛠️ Tech stack
+## 🛠️ Minha stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,postgres,html,css,js,git,github,vscode&perline=8" alt="Python, PostgreSQL, HTML, CSS, JavaScript, Git, GitHub e VS Code" />
@@ -39,7 +39,7 @@ Sou bióloga licenciada e hoje trabalho com **RPA e automação de processos**, 
   <img src="https://img.shields.io/badge/Análise_de_Dados_e_IA-2E5E3E?style=flat-square" alt="Análise de Dados e IA" />
 </p>
 
-## 📚 Featured project
+## 📚 Projeto em destaque
 
 <table>
   <tr>
