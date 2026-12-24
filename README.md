@@ -14,7 +14,7 @@ const marinara = {
   background: "Bióloga licenciada 🧫",
   studying: "Análise e Desenvolvimento de Sistemas (ADS) 🎓",
   building: ["Read Journal 📚", "automações que economizam tempo 🤖"],
-  learning: ["HTML", "CSS", "JavaScript", "Git & GitHub", "Databricks", "Apache Spark"],
+  learning: ["n8n", "APIs e integrações", "HTML", "CSS", "JavaScript", "Git & GitHub"],
   tech: {
     automation: ["Python", "n8n", "Selenium"],
     data: ["SQL", "PostgreSQL"],
@@ -36,7 +36,7 @@ Sou bióloga licenciada e hoje trabalho com **RPA e automação de processos**, 
   <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n" />
   <img src="https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white" alt="Selenium" />
   <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/Análise_de_Dados_e_IA-2E5E3E?style=flat-square" alt="Análise de Dados e IA" />
+  <img src="https://img.shields.io/badge/APIs_e_integra%C3%A7%C3%B5es-2E5E3E?style=flat-square" alt="APIs e integrações" />
 </p>
 
 ## 📚 Projeto em destaque
@@ -53,10 +53,10 @@ Sou bióloga licenciada e hoje trabalho com **RPA e automação de processos**, 
     </td>
     <td width="50%" valign="top">
       <h3>🤖 Automações & estudos</h3>
-      <p>Experimentos de automação e dados do dia a dia de RPA: fluxos com Python e n8n, consultas SQL e estudos de análise de dados e IA.</p>
+      <p>Experimentos de automação e desenvolvimento do dia a dia de RPA: fluxos com Python e n8n, integrações com APIs e estudos contínuos de dev.</p>
       <p><strong>Status:</strong> estudos contínuos 🌱<br />
       <strong>Stack:</strong> Python · n8n · Selenium · SQL<br />
-      <strong>Aprendendo:</strong> Databricks e Apache Spark</p>
+      <strong>Aprendendo:</strong> n8n, APIs e integrações</p>
       <p><em>Automatizar o repetitivo para sobrar tempo para o que importa.</em></p>
     </td>
   </tr>
