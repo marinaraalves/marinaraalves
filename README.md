@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.png" alt="Marinara Alves — RPA, Automação, Dados e Desenvolvimento" width="100%" />
+  <img src="./assets/banner.svg" alt="Marinara Alves — RPA, Automação, Dados e Desenvolvimento" width="100%" />
 </p>
 
 <p align="center">
